@@ -1,0 +1,1 @@
+![Business Model Canvass Image](https://github.com/FarhanHyder/PooledHouse/blob/master/docs/BusinessModelCanvas.png)

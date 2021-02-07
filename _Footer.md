@@ -1,0 +1,1 @@
+Current stable hosted site: http://front-end-20190514013450-hostingbucket-phdev.s3-website-us-east-1.amazonaws.com/
